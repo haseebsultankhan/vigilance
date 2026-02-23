@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.AppCompatButton
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/btnPrimary"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/button_height"
+    android:background="@drawable/bg_button_primary"
+    android:textColor="@color/color_text_on_primary"
+    android:textSize="@dimen/text_size_button"
+    android:fontFamily="sans-serif-medium"
+    android:textAllCaps="false"
+    android:gravity="center"
+    android:paddingStart="@dimen/button_padding_horizontal"
+    android:paddingEnd="@dimen/button_padding_horizontal" />

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ==================== Text Styles ==================== -->
+    <style name="TextStyle.Headline">
+        <item name="android:textSize">@dimen/text_size_headline</item>
+        <item name="android:textColor">@color/color_text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextStyle.Title">
+        <item name="android:textSize">@dimen/text_size_title</item>
+        <item name="android:textColor">@color/color_text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TextStyle.Subtitle">
+        <item name="android:textSize">@dimen/text_size_subtitle</item>
+        <item name="android:textColor">@color/color_text_primary</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="TextStyle.Body">
+        <item name="android:textSize">@dimen/text_size_body</item>
+        <item name="android:textColor">@color/color_text_primary</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+    </style>
+
+    <style name="TextStyle.Caption">
+        <item name="android:textSize">@dimen/text_size_caption</item>
+        <item name="android:textColor">@color/color_text_secondary</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="TextStyle.Overline">
+        <item name="android:textSize">@dimen/text_size_overline</item>
+        <item name="android:textColor">@color/color_text_secondary</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.08</item>
+    </style>
+
+    <style name="TextStyle.Label">
+        <item name="android:textSize">@dimen/text_size_label</item>
+        <item name="android:textColor">@color/color_text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TextStyle.Button">
+        <item name="android:textSize">@dimen/text_size_button</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="TextStyle.Input">
+        <item name="android:textSize">@dimen/text_size_input</item>
+        <item name="android:textColor">@color/color_text_primary</item>
+        <item name="android:textColorHint">@color/color_text_hint</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="TextStyle.HeaderTitle">
+        <item name="android:textSize">@dimen/text_size_headline</item>
+        <item name="android:textColor">@color/color_text_on_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- ==================== Section Title ==================== -->
+    <style name="TextStyle.SectionTitle">
+        <item name="android:textSize">@dimen/text_size_subtitle</item>
+        <item name="android:textColor">@color/color_text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:paddingTop">@dimen/spacing_md</item>
+        <item name="android:paddingBottom">@dimen/spacing_sm</item>
+    </style>
+
+    <!-- ==================== Link Style ==================== -->
+    <style name="TextStyle.Link">
+        <item name="android:textSize">@dimen/text_size_body</item>
+        <item name="android:textColor">@color/color_text_link</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- ==================== Chip Styles ==================== -->
+    <style name="ChipStyle">
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">@dimen/text_size_body</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:paddingStart">@dimen/severity_chip_padding_horizontal</item>
+        <item name="android:paddingEnd">@dimen/severity_chip_padding_horizontal</item>
+        <item name="android:minHeight">@dimen/severity_chip_height</item>
+    </style>
+
+    <style name="ChipStyle.Selected">
+        <item name="android:background">@drawable/bg_chip_selected</item>
+        <item name="android:textColor">@color/color_chip_selected_text</item>
+    </style>
+
+    <style name="ChipStyle.Unselected">
+        <item name="android:background">@drawable/bg_chip_unselected</item>
+        <item name="android:textColor">@color/color_chip_unselected_text</item>
+    </style>
+
+</resources>

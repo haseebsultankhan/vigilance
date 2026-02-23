@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ==================== App ==================== -->
+    <string name="app_name">Vigilance Reporting System</string>
+    <string name="app_title_line1">Vigilance</string>
+    <string name="app_title_line2">Reporting System</string>
+    <string name="app_copyright">Copyright © NADRA 2015 - 2026 All Rights Reserved.</string>
+
+    <!-- ==================== Login ==================== -->
+    <string name="login_title">Login</string>
+    <string name="login_subtitle">Enter user details to continue</string>
+    <string name="label_citizen_number">Citizen Number*</string>
+    <string name="hint_citizen_number">12345–1234567–1</string>
+    <string name="label_password">Enter password</string>
+    <string name="hint_password">Enter password</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_continue_offline">Continue Offline</string>
+    <string name="label_forgot_password">Forgot Password</string>
+    <string name="label_or">OR</string>
+
+    <!-- ==================== Home / Dashboard ==================== -->
+    <string name="home_title">Report Occurrence</string>
+    <string name="label_offline_mode">You are on offline mode</string>
+    <string name="label_report_created">Report Created Draft</string>
+    <string name="label_not_synchronized">Not synchronized</string>
+
+    <!-- ==================== Occurrence Types ==================== -->
+    <string name="title_select_occurrence">Select Occurrence Types</string>
+    <string name="occurrence_policy_media">Policy &amp; Media Related Occurrence</string>
+    <string name="occurrence_operational_disruption">Operational Disruption</string>
+    <string name="occurrence_hr_admin">HR &amp; Administrative Issue</string>
+    <string name="occurrence_alien_detection">Alien Detection / Identity Fraud</string>
+    <string name="occurrence_security_incident">Security Incident</string>
+    <string name="occurrence_system_technical">System &amp; Technical Incident</string>
+    <string name="occurrence_zonal_board">Zonal Board Proceedings</string>
+    <string name="occurrence_public_complaint">Public Complaint / Grievance</string>
+    <string name="occurrence_compliance_audit">Compliance &amp; Audit Observation</string>
+    <string name="occurrence_misc_intelligence">Miscellaneous Intelligence / Info Report</string>
+
+    <!-- ==================== New Occurrence Steps ==================== -->
+    <string name="title_new_occurrence">New Occurrence</string>
+    <string name="step_format">%1$d/%2$d</string>
+
+    <!-- ==================== Officer Details (Step 2) ==================== -->
+    <string name="title_officer_details">Information Officer Details</string>
+    <string name="label_officer_name">Information Officer Name*</string>
+    <string name="hint_officer_name">Enter Officer Name</string>
+    <string name="label_designation">Designation*</string>
+    <string name="hint_designation">Select Designation</string>
+    <string name="label_zone">Zone*</string>
+    <string name="hint_zone">Select Zone</string>
+    <string name="label_region">Region*</string>
+    <string name="hint_region">Select Region</string>
+
+    <!-- ==================== Incident Details ==================== -->
+    <string name="title_incident_details">Incident Details</string>
+    <string name="label_incident_date">Incident Date*</string>
+    <string name="hint_date">DD/MM/YYYY</string>
+    <string name="label_incident_time">Incident Time*</string>
+    <string name="hint_time">HH:MM</string>
+    <string name="label_location">Location*</string>
+    <string name="hint_location">Enter Location</string>
+
+    <!-- ==================== Publication / Broadcast ==================== -->
+    <string name="title_publication_broadcast">Publication / Broadcast</string>
+    <string name="label_pub_date">Publication / Broadcast Date*</string>
+    <string name="label_pub_time">Publication / Broadcast Time</string>
+
+    <!-- ==================== Report Details (Step 3) ==================== -->
+    <string name="title_short_title">Short Title</string>
+    <string name="hint_short_title">Enter Title</string>
+    <string name="label_max_chars">(Max 120 chars)</string>
+    <string name="title_severity_level">Severity Level</string>
+    <string name="severity_low">Low</string>
+    <string name="severity_medium">Medium</string>
+    <string name="severity_critical">Critical</string>
+    <string name="title_detailed_description">Detailed Description</string>
+    <string name="hint_description">Enter Description</string>
+    <string name="label_report_id">Report ID: %1$s</string>
+    <string name="label_report_date">Report Date: %1$s</string>
+
+    <!-- ==================== Media Fields ==================== -->
+    <string name="title_media_type">Media Type</string>
+    <string name="media_print">Print</string>
+    <string name="media_digital">Digital</string>
+    <string name="media_tv">TV</string>
+    <string name="media_social_media">Social Media</string>
+    <string name="label_external_link">External Link / URL</string>
+    <string name="hint_external_link">Enter link</string>
+    <string name="label_article_title">Article / Program Title*</string>
+    <string name="hint_article_title">Enter Article / Program Title</string>
+    <string name="label_author_name">Author / Anchor Name*</string>
+    <string name="hint_author_name">Enter Author / Anchor Name</string>
+
+    <!-- ==================== Suspect Details (Step 4 - Alien) ==================== -->
+    <string name="title_suspect_details">Suspect Details</string>
+    <string name="label_full_name">Full Name*</string>
+    <string name="hint_full_name">Enter Full Name</string>
+    <string name="label_father_name">Father Name*</string>
+    <string name="hint_father_name">Enter Father Name</string>
+    <string name="label_dob">Date of Birth*</string>
+    <string name="label_citizen_number_suspect">Citizen Number*</string>
+    <string name="hint_citizen_number_suspect">Enter Citizen Number</string>
+    <string name="label_nrc">NRC</string>
+    <string name="hint_nrc">Enter Registration Center</string>
+
+    <!-- ==================== Suspicion Type ==================== -->
+    <string name="title_suspicion_type">Suspicion Type</string>
+    <string name="suspicion_foreign_national">Foreign National</string>
+    <string name="suspicion_fake_parentage">Fake Parentage</string>
+    <string name="suspicion_duplicate_cnic">Duplicate CNIC</string>
+
+    <!-- ==================== Source of Detection ==================== -->
+    <string name="title_source_detection">Source of Detection</string>
+    <string name="source_system">System</string>
+    <string name="source_mne">M&amp;E</string>
+    <string name="source_public_tip">Public Tip</string>
+
+    <!-- ==================== NADRA Record Status ==================== -->
+    <string name="title_record_status">NADRA Record Status</string>
+    <string name="status_active">Active</string>
+    <string name="status_blocked">Blocked</string>
+    <string name="status_suspended">Suspended</string>
+
+    <!-- ==================== Previous Case History ==================== -->
+    <string name="title_previous_case">Previous Case History?</string>
+    <string name="label_yes">Yes</string>
+    <string name="label_no">No</string>
+
+    <!-- ==================== Attachments (Final Step) ==================== -->
+    <string name="title_attachments">Attachments</string>
+    <string name="label_upload_prompt">Tap to Choose a file or document</string>
+    <string name="label_supported_formats">Supported formats: JPG, PNG (Max file size: 300kb)</string>
+    <string name="title_uploaded_documents">Uploaded Documents</string>
+
+    <!-- ==================== Navigation Buttons ==================== -->
+    <string name="btn_back">Back</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_submit">Submit</string>
+
+    <!-- ==================== Common ==================== -->
+    <string name="label_required">*</string>
+    <string name="label_select">Select</string>
+    <string name="label_cancel">Cancel</string>
+    <string name="label_ok">OK</string>
+    <string name="label_retry">Retry</string>
+    <string name="label_error">Error</string>
+    <string name="label_loading">Loading…</string>
+
+    <!-- ==================== Error Messages ==================== -->
+    <string name="error_field_required">This field is required</string>
+    <string name="error_invalid_cnic">Invalid Citizen Number format</string>
+    <string name="error_invalid_password">Invalid password</string>
+    <string name="error_file_too_large">File size exceeds 300kb limit</string>
+    <string name="error_unsupported_format">Unsupported file format</string>
+    <string name="error_network">Network error. Please try again.</string>
+
+    <!-- ==================== Content Descriptions ==================== -->
+    <string name="cd_app_logo">NADRA Vigilance Logo</string>
+    <string name="cd_back_button">Go back</string>
+    <string name="cd_delete_file">Remove file</string>
+    <string name="cd_upload_icon">Upload file</string>
+    <string name="cd_dropdown_arrow">Open dropdown</string>
+    <string name="cd_password_toggle">Toggle password visibility</string>
+    <string name="cd_severity_indicator">Severity indicator</string>
+    <string name="cd_sync_status">Synchronization status</string>
+
+    <!-- Missing references used in Kotlin -->
+    <string name="error_select_occurrence_type">Please select an occurrence type</string>
+    <string name="hint_cnic">12345-1234567-1</string>
+    <string name="hint_enter_link">Enter link</string>
+    <string name="hint_enter_title">Enter Title</string>
+    <string name="label_short_title">Short Title</string>
+    <string name="label_report_id_value">Report ID: %1$s</string>
+    <string name="label_report_date_value">Report Date: %1$s</string>
+    <string name="status_not_synced">Not synchronized</string>
+    <string name="status_synced">Synchronized</string>
+    <string name="type_alien_detection">Alien Detection / Identity Fraud</string>
+
+</resources>

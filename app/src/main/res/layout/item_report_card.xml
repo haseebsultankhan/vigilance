@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/spacing_sm"
+    android:background="@drawable/bg_card"
+    android:clipToPadding="false">
+
+    <!-- Severity indicator strip on left -->
+    <View
+        android:id="@+id/severityStrip"
+        android:layout_width="@dimen/report_card_severity_indicator_width"
+        android:layout_height="0dp"
+        android:background="@drawable/bg_report_card_severity_medium"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Card content -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/card_padding"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/severityStrip"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- Type badge -->
+        <TextView
+            android:id="@+id/tvTypeBadge"
+            style="@style/TextStyle.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_step_badge"
+            android:paddingStart="@dimen/spacing_sm"
+            android:paddingEnd="@dimen/spacing_sm"
+            android:paddingTop="@dimen/spacing_xxs"
+            android:paddingBottom="@dimen/spacing_xxs"
+            android:textColor="@color/color_accent" />
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tvReportTitle"
+            style="@style/TextStyle.Subtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:fontFamily="sans-serif-medium"
+            android:maxLines="2"
+            android:ellipsize="end" />
+
+        <!-- Date & Location -->
+        <TextView
+            android:id="@+id/tvDateLocation"
+            style="@style/TextStyle.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs" />
+
+        <!-- Severity badge -->
+        <TextView
+            android:id="@+id/tvSeverityBadge"
+            style="@style/TextStyle.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:paddingStart="@dimen/spacing_sm"
+            android:paddingEnd="@dimen/spacing_sm"
+            android:paddingTop="@dimen/spacing_xxs"
+            android:paddingBottom="@dimen/spacing_xxs"
+            android:textColor="@color/color_white"
+            android:fontFamily="sans-serif-medium" />
+
+        <!-- Description preview -->
+        <TextView
+            android:id="@+id/tvDescription"
+            style="@style/TextStyle.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:maxLines="3"
+            android:ellipsize="end"
+            android:textColor="@color/color_text_secondary" />
+
+        <!-- Sync status -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/ivSyncStatus"
+                android:layout_width="@dimen/icon_size_xs"
+                android:layout_height="@dimen/icon_size_xs"
+                android:layout_marginEnd="@dimen/spacing_xs"
+                android:src="@drawable/ic_sync_pending"
+                android:contentDescription="@string/cd_sync_status" />
+
+            <TextView
+                android:id="@+id/tvSyncStatus"
+                style="@style/TextStyle.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_not_synchronized"
+                android:textColor="@color/color_sync_pending" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

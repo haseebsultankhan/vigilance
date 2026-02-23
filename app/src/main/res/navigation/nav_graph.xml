@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <!-- Login -->
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.nadra.vigilance.ui.login.LoginFragment"
+        android:label="@string/login_title"
+        tools:layout="@layout/fragment_login">
+
+        <action
+            android:id="@+id/action_login_to_home"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left" />
+
+    </fragment>
+
+    <!-- Home / Dashboard -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.nadra.vigilance.ui.home.HomeFragment"
+        android:label="@string/home_title"
+        tools:layout="@layout/fragment_home">
+
+        <action
+            android:id="@+id/action_home_to_selectType"
+            app:destination="@id/selectTypeFragment" />
+
+    </fragment>
+
+    <!-- Step 1: Select Occurrence Type -->
+    <fragment
+        android:id="@+id/selectTypeFragment"
+        android:name="com.nadra.vigilance.ui.occurrence.select_type.SelectTypeFragment"
+        android:label="@string/title_select_occurrence"
+        tools:layout="@layout/fragment_select_type">
+
+        <action
+            android:id="@+id/action_selectType_to_officerDetails"
+            app:destination="@id/officerDetailsFragment" />
+
+        <argument
+            android:name="totalSteps"
+            app:argType="integer"
+            android:defaultValue="4" />
+
+    </fragment>
+
+    <!-- Step 2: Officer Details -->
+    <fragment
+        android:id="@+id/officerDetailsFragment"
+        android:name="com.nadra.vigilance.ui.occurrence.officer_details.OfficerDetailsFragment"
+        android:label="@string/title_officer_details"
+        tools:layout="@layout/fragment_officer_details">
+
+        <action
+            android:id="@+id/action_officerDetails_to_reportDetails"
+            app:destination="@id/reportDetailsFragment" />
+
+        <argument
+            android:name="occurrenceType"
+            app:argType="string" />
+
+        <argument
+            android:name="totalSteps"
+            app:argType="integer"
+            android:defaultValue="4" />
+
+    </fragment>
+
+    <!-- Step 3: Report Details -->
+    <fragment
+        android:id="@+id/reportDetailsFragment"
+        android:name="com.nadra.vigilance.ui.occurrence.report_details.ReportDetailsFragment"
+        android:label="Report Details"
+        tools:layout="@layout/fragment_report_details">
+
+        <action
+            android:id="@+id/action_reportDetails_to_suspectDetails"
+            app:destination="@id/suspectDetailsFragment" />
+
+        <action
+            android:id="@+id/action_reportDetails_to_attachments"
+            app:destination="@id/attachmentsFragment" />
+
+        <argument
+            android:name="occurrenceType"
+            app:argType="string" />
+
+        <argument
+            android:name="totalSteps"
+            app:argType="integer"
+            android:defaultValue="4" />
+
+    </fragment>
+
+    <!-- Step 4 (Alien only): Suspect Details -->
+    <fragment
+        android:id="@+id/suspectDetailsFragment"
+        android:name="com.nadra.vigilance.ui.occurrence.suspect_details.SuspectDetailsFragment"
+        android:label="@string/title_suspect_details"
+        tools:layout="@layout/fragment_suspect_details">
+
+        <action
+            android:id="@+id/action_suspectDetails_to_attachments"
+            app:destination="@id/attachmentsFragment" />
+
+        <argument
+            android:name="occurrenceType"
+            app:argType="string" />
+
+    </fragment>
+
+    <!-- Final Step: Attachments -->
+    <fragment
+        android:id="@+id/attachmentsFragment"
+        android:name="com.nadra.vigilance.ui.occurrence.attachments.AttachmentsFragment"
+        android:label="@string/title_attachments"
+        tools:layout="@layout/fragment_attachments">
+
+        <action
+            android:id="@+id/action_attachments_to_home"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/homeFragment"
+            app:popUpToInclusive="true" />
+
+        <argument
+            android:name="occurrenceType"
+            app:argType="string" />
+
+        <argument
+            android:name="totalSteps"
+            app:argType="integer"
+            android:defaultValue="4" />
+
+    </fragment>
+
+</navigation>

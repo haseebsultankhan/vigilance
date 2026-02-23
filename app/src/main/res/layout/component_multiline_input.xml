@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tvLabel"
+        style="@style/TextStyle.Label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/input_label_margin_bottom" />
+
+    <EditText
+        android:id="@+id/etMultiline"
+        style="@style/TextStyle.Input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="120dp"
+        android:background="@drawable/bg_input_field"
+        android:padding="@dimen/input_padding_horizontal"
+        android:gravity="top|start"
+        android:inputType="textMultiLine"
+        android:importantForAutofill="no" />
+
+</LinearLayout>

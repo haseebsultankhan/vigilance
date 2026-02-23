@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ==================== Brand Colors ==================== -->
+    <color name="color_primary">#1A3C34</color>
+    <color name="color_primary_dark">#0F2620</color>
+    <color name="color_primary_variant">#2E7D52</color>
+    <color name="color_accent">#388E3C</color>
+
+    <!-- ==================== Greens ==================== -->
+    <color name="color_green_button">#2E7D32</color>
+    <color name="color_green_button_pressed">#1B5E20</color>
+    <color name="color_green_light">#E8F5E9</color>
+    <color name="color_green_chip">#4CAF50</color>
+
+    <!-- ==================== Severity Colors ==================== -->
+    <color name="color_severity_low">#4CAF50</color>
+    <color name="color_severity_low_bg">#E8F5E9</color>
+    <color name="color_severity_medium">#FF9800</color>
+    <color name="color_severity_medium_bg">#FFF3E0</color>
+    <color name="color_severity_critical">#D32F2F</color>
+    <color name="color_severity_critical_bg">#FFEBEE</color>
+
+    <!-- ==================== Neutrals ==================== -->
+    <color name="color_white">#FFFFFF</color>
+    <color name="color_black">#000000</color>
+    <color name="color_background">#F5F5F5</color>
+    <color name="color_surface">#FFFFFF</color>
+    <color name="color_card_background">#FFFFFF</color>
+
+    <!-- ==================== Text Colors ==================== -->
+    <color name="color_text_primary">#212121</color>
+    <color name="color_text_secondary">#757575</color>
+    <color name="color_text_hint">#9E9E9E</color>
+    <color name="color_text_disabled">#BDBDBD</color>
+    <color name="color_text_on_primary">#FFFFFF</color>
+    <color name="color_text_link">#1565C0</color>
+
+    <!-- ==================== Borders & Dividers ==================== -->
+    <color name="color_border">#E0E0E0</color>
+    <color name="color_border_focused">#388E3C</color>
+    <color name="color_divider">#EEEEEE</color>
+
+    <!-- ==================== Status / Feedback ==================== -->
+    <color name="color_error">#D32F2F</color>
+    <color name="color_success">#388E3C</color>
+    <color name="color_warning">#F57C00</color>
+    <color name="color_info">#1565C0</color>
+
+    <!-- ==================== Offline Banner ==================== -->
+    <color name="color_offline_banner_bg">#FFF8E1</color>
+    <color name="color_offline_banner_text">#F57F17</color>
+    <color name="color_offline_banner_border">#FFE082</color>
+
+    <!-- ==================== Sync Status ==================== -->
+    <color name="color_sync_pending">#FF9800</color>
+    <color name="color_sync_done">#4CAF50</color>
+    <color name="color_sync_failed">#D32F2F</color>
+
+    <!-- ==================== Chip / Tag ==================== -->
+    <color name="color_chip_selected_bg">#2E7D32</color>
+    <color name="color_chip_selected_text">#FFFFFF</color>
+    <color name="color_chip_unselected_bg">#F5F5F5</color>
+    <color name="color_chip_unselected_text">#757575</color>
+    <color name="color_chip_border">#E0E0E0</color>
+
+    <!-- ==================== Overlay / Scrim ==================== -->
+    <color name="color_overlay">#80000000</color>
+    <color name="color_ripple">#201A3C34</color>
+
+    <!-- ==================== Status Bar ==================== -->
+    <color name="color_status_bar">#0F2620</color>
+
+    <!-- Aliases for Kotlin code references -->
+    <color name="severity_low">@color/color_severity_low</color>
+    <color name="severity_medium">@color/color_severity_medium</color>
+    <color name="severity_critical">@color/color_severity_critical</color>
+    <color name="text_primary">@color/color_text_primary</color>
+    <color name="text_hint">@color/color_text_hint</color>
+    <color name="white">@color/color_white</color>
+    <color name="transparent">#00000000</color>
+
+</resources>

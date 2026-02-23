@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Shield icon representing Vigilance -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,26L30,36v14c0,13.2 10.2,25.6 24,28.4C67.8,75.6 78,63.2 78,50V36L54,26zM54,55h-0.5V41h1v14H54zM54,38c-1.1,0 -2,-0.9 -2,-2s0.9,-2 2,-2 2,0.9 2,2 -0.9,2 -2,2z" />
+</vector>

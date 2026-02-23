@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/offlineBanner"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/offline_banner_height"
+    android:background="@drawable/bg_offline_banner"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/offline_banner_padding_horizontal"
+    android:paddingEnd="@dimen/offline_banner_padding_horizontal">
+
+    <ImageView
+        android:layout_width="@dimen/icon_size_xs"
+        android:layout_height="@dimen/icon_size_xs"
+        android:layout_marginEnd="@dimen/spacing_sm"
+        android:src="@drawable/ic_warning"
+        android:contentDescription="@null" />
+
+    <TextView
+        android:id="@+id/tvOfflineMessage"
+        style="@style/TextStyle.Caption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/label_offline_mode"
+        android:textColor="@color/color_offline_banner_text"
+        android:fontFamily="sans-serif-medium" />
+
+</LinearLayout>
